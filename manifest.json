@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "channel": "STABLE",
+  "snapshotId": "local-1",
+  "clientVersion": "1.0-SNAPSHOT",
+  "minimumLauncherVersion": "1.0.0",
+  "protocolVersion": 10,
+  "publishedAt": "2026-12-03T12:26:28.267868196Z",
+  "releaseNotes": [],
+  "files": []
+}
