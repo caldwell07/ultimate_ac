@@ -1,0 +1,34 @@
+{
+  "smallSatchel": {
+    "rotX": 0.0,
+    "rotY": 0.0,
+    "rotZ": 0.0,
+    "offX": 0.0,
+    "offY": 0.0,
+    "offZ": 0.0
+  },
+  "9m_cartridge": {
+    "rotX": 0.0,
+    "rotY": 0.0,
+    "rotZ": 0.0,
+    "offX": 0.0,
+    "offY": 0.0,
+    "offZ": 0.0
+  },
+  "thompson": {
+    "rotX": 90.0,
+    "rotY": 0.0,
+    "rotZ": 0.0,
+    "offX": 0.0,
+    "offY": 0.0,
+    "offZ": 0.0
+  },
+  "redDot": {
+    "rotX": 90.0,
+    "rotY": 0.0,
+    "rotZ": 0.0,
+    "offX": 0.0,
+    "offY": 0.0,
+    "offZ": 0.0
+  }
+}

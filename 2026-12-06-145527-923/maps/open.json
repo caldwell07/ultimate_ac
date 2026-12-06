@@ -1,0 +1,18 @@
+{
+  "worldSize": 20,
+  "renderDistance": 20,
+  "cameraX": 0.0,
+  "cameraY": 5.0,
+  "cameraZ": 10.0,
+  "cameraYaw": -90.0,
+  "cameraPitch": -20.0,
+  "assetTree": [
+    {
+      "name": "Models",
+      "filePath": "Models",
+      "children": []
+    }
+  ],
+  "objects": [],
+  "chunkTextures": []
+}

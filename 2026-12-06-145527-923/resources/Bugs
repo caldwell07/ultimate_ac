@@ -1,0 +1,1 @@
+looking through the project files, where is the sound map for footsteps? I checked in player.java, chunk.java, soundengine.java and gamelauncher.java and I cant find where it is decided what footstep sounds will play for each material.

@@ -1,0 +1,41 @@
+Smoke Test
+--------------
+
+[ ] S1. Move
+       Walk forward for 5 seconds without touching the mouse.
+       Player should travel in a straight line at the correct speed.
+
+[ ] S2. Diagonal move
+       Hold W+D. Player should move diagonally at the same speed
+       as W alone (not 1.41x, not 0.7x).
+
+[ ] S3. Sprint
+       Hold Shift+W for the full stamina duration, then stop.
+       Sprint should deplete stamina, then stamina refills
+       after the cooldown.
+
+[ ] S4. Collision
+       Walk into a wall. Player should stop at the wall, not
+       pass through, not stick. Walk into a corner. Player
+       should stop, not slide unpredictably.
+
+[ ] S5. Zombie chase
+       Let a zombie approach. Its movement should be smooth,
+       not stuttering. It should path around obstacles.
+
+[ ] S6. Shooting
+       Fire a burst. Every bullet should spawn a tracer, play
+       a sound, and apply damage if it hits.
+
+[ ] S7. Footsteps
+       Walk in a raid. Footsteps should play at a consistent
+       rhythm, and the material sound should match the ground
+       (grass vs metal vs concrete).
+
+[ ] S8. Death
+       Let a zombie kill you. Full death sequence should run:
+       fall, fade, load safe zone, fade in.
+
+[ ] S9. Extraction
+       Stand in the extraction beam when it appears. Should
+       load the safe zone.

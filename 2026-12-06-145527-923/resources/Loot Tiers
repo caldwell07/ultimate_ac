@@ -1,0 +1,88 @@
+Loot Tier 1:
+	thompson.obj
+	marlin.obj
+	doubleBShotgun.obj
+	crossbow.obj
+	9a_91.obj
+	as_val.obj
+	9m.obj, (1 - 100x)
+	shell.obj (1 - 12x)
+	arrow.obj
+		smallSatchel.obj
+Tier 1 secondary drop table:
+	mp5.obj
+	9mExpl.obj
+	shellExpl.obj
+	redDotAttachment.obj
+
+Loot Tier 2:
+	uzi.obj
+	remington870.obj
+	m4a1.obj
+	556.obj
+	slug.obj
+	45acp.obj
+		largeSatchel.obj
+Tier 2 secondary drop table:
+	m16a1.obj
+	gripAttachment.obj
+	slugExpl.obj
+	556Expl.obj
+	
+Loot Tier 3:
+	spas12.obj
+	ash_12.obj
+	ak308.obj
+	ak74m.obj
+	m4Carbine.obj
+	mac10.obj
+	762.obj
+	556.obj
+	shell.obj
+		hikingPack.obj
+Tier 3 secondary drop table:
+	vector.obj
+	g36.obj
+	762Expl.obj
+	supressorAttachment.obj
+	
+Loot Tier 4:
+	hk_416a5.obj
+	ump.obj
+	acr.obj
+	762.obj
+	556.obj
+		duffelBag.obj
+Tier 4 secondary drop table:
+	extendedMagAttachment.obj
+	acrsbr.obj
+	556Expl.obj
+	
+Loot Tier 5:
+	hk416.obj
+	ak47.obj
+	scarh.obj
+	556.obj
+	762.obj
+		largeHikingPack.obj
+Tier 5 secondary drop table:
+	mp40.obj
+	compensatorAttachment.obj
+	
+Loot Tier 6:
+	m4_blackout.obj
+	308.obj
+		fieldPack.obj
+Tier 6 secondary drop table:
+	holographicAttahcment.obj
+	hk433.obj
+	308Expl.obj
+	
+Loot Tier 7:
+	m7.obj
+		largeFieldPack.obj
+Tier 7 secondary drop table:
+	xm8Carbine.obj
+	68m.obj
+	mfmdAttachment.obj
+	

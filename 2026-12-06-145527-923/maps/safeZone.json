@@ -1,0 +1,2161 @@
+{
+  "worldSize": 30,
+  "renderDistance": 14,
+  "extractionTime": 600.0,
+  "cameraX": -27.803383,
+  "cameraY": 3.6508873,
+  "cameraZ": -36.296932,
+  "cameraYaw": 1086.995,
+  "cameraPitch": -16.799982,
+  "assetTree": [
+    {
+      "name": "Models",
+      "children": [
+        {
+          "name": "block1.obj",
+          "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+          "children": []
+        },
+        {
+          "name": "cornerquarterblock1.obj",
+          "filePath": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+          "children": []
+        },
+        {
+          "name": "thinblock.obj",
+          "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+          "children": []
+        },
+        {
+          "name": "cornerblock1.obj",
+          "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+          "children": []
+        },
+        {
+          "name": "cornerquarterblock2.obj",
+          "filePath": "assets/models/imported/cornerquarterblock2_9af830060c2f/cornerquarterblock2.obj",
+          "children": []
+        },
+        {
+          "name": "quarterblock1.obj",
+          "filePath": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+          "children": []
+        },
+        {
+          "name": "chest.obj",
+          "filePath": "assets/models/imported/chest_50152c130100/chest.obj",
+          "children": []
+        },
+        {
+          "name": "desk.obj",
+          "filePath": "assets/models/imported/desk_194b6a318377/desk.obj",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "x": -13.553267,
+      "y": 0.0,
+      "z": -9.976779,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": true,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": 9.981762,
+      "y": 0.0,
+      "z": 8.354673,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+      "x": -10.124952,
+      "y": 0.0,
+      "z": 4.5161247,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": 6.1392765,
+      "y": 0.0,
+      "z": 68.3976,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+      "x": -15.220495,
+      "y": 0.0,
+      "z": 37.584904,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+      "x": -1.8228459,
+      "y": 0.0,
+      "z": 37.8944,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": -12.495859,
+      "y": 0.0,
+      "z": 23.584349,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 10.478831,
+      "y": 0.0,
+      "z": 32.885963,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": -16.44405,
+      "y": 0.0,
+      "z": 70.322914,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": -37.90054,
+      "y": 0.0,
+      "z": 68.03371,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": -49.54573,
+      "y": 0.0,
+      "z": 45.99614,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": -49.347908,
+      "y": 0.0,
+      "z": 27.276318,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": -48.969337,
+      "y": 0.0,
+      "z": 8.142486,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": -75.56178,
+      "y": 0.0,
+      "z": 14.647203,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": -75.51148,
+      "y": 1.9073486E-6,
+      "z": 40.905308,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": 10.933316,
+      "y": 0.0,
+      "z": -38.417217,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": -45.86282,
+      "y": 0.0,
+      "z": -34.284977,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+      "x": -12.418784,
+      "y": 0.0,
+      "z": -28.81287,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": -91.26249,
+      "y": 0.0,
+      "z": -34.284977,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": -67.3769,
+      "y": 0.0,
+      "z": -34.6511,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": -17.968174,
+      "y": 0.0,
+      "z": -60.019108,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": -36.678036,
+      "y": 0.0,
+      "z": -50.496105,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+      "x": -14.01817,
+      "y": 1.9073486E-6,
+      "z": -43.73701,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": 48.621597,
+      "y": 0.0,
+      "z": -36.81535,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": 49.00956,
+      "y": 0.0,
+      "z": -2.4539394,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+      "x": -1.5911388,
+      "y": 0.0,
+      "z": -72.492294,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 9.311508,
+      "y": 0.0,
+      "z": -79.77391,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "x": 25.808924,
+      "y": 0.0,
+      "z": -77.824715,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 49.030437,
+      "y": 0.0,
+      "z": -72.71533,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+      "x": 65.4477,
+      "y": 0.0,
+      "z": -76.124016,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 81.86589,
+      "y": 0.0,
+      "z": -73.229195,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+      "x": 82.22982,
+      "y": 0.0,
+      "z": -47.419476,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 99.52265,
+      "y": 0.0,
+      "z": -47.03074,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 88.91745,
+      "y": 0.0,
+      "z": -35.92074,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": 105.40797,
+      "y": 0.0,
+      "z": -19.498062,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "x": 99.76005,
+      "y": 0.0,
+      "z": 1.8504448,
+      "rotX": 0.0,
+      "rotY": 90.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "x": 89.74734,
+      "y": -1.9073486E-6,
+      "z": 17.87117,
+      "rotX": 0.0,
+      "rotY": 180.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/chest_50152c130100/chest.obj",
+      "x": -0.49599957,
+      "y": 0.0,
+      "z": -33.966373,
+      "rotX": 0.0,
+      "rotY": 270.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    },
+    {
+      "filePath": "assets/models/imported/desk_194b6a318377/desk.obj",
+      "x": -29.076427,
+      "y": 0.0,
+      "z": -43.97622,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "scale": 1.0,
+      "spawnPoint": false,
+      "extractionPoint": false,
+      "lootPile": false,
+      "zombieSpawner": false,
+      "zombiePathNode": false,
+      "customHitbox": false,
+      "lootTier": 1,
+      "hasCollision": true,
+      "locked": false
+    }
+  ],
+  "chunkTextures": [
+    {
+      "chunkX": -15,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -15,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -15,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -14,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -14,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -14,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -13,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -13,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -13,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -12,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -12,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -12,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -11,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -11,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -11,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -10,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -10,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -10,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -9,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -9,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -9,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -8,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -8,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -8,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -7,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -7,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -7,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -6,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -5,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -4,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -3,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -2,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": -1,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 0,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 1,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 8,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 9,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 10,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 11,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 12,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 13,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 2,
+      "chunkZ": 14,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 8,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 9,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 10,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 11,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 12,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 13,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 3,
+      "chunkZ": 14,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 8,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 9,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 10,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 11,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 12,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 13,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 4,
+      "chunkZ": 14,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 5,
+      "chunkZ": 5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 6,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 7,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": 2,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 8,
+      "chunkZ": 3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -3,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -2,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": -1,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": 0,
+      "texturePath": "resources/textures/gravel.png"
+    },
+    {
+      "chunkX": 9,
+      "chunkZ": 1,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 10,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 10,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 10,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 10,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -10,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -9,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -8,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 11,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -10,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -9,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -8,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/asphalt.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 12,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -10,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -9,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -8,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -7,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -6,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -5,
+      "texturePath": "resources/textures/concrete.png"
+    },
+    {
+      "chunkX": 13,
+      "chunkZ": -4,
+      "texturePath": "resources/textures/concrete.png"
+    }
+  ]
+}

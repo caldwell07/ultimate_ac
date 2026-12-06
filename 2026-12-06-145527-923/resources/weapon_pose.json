@@ -1,0 +1,59 @@
+{
+  "thompson": {
+    "hipScale": 0.00198,
+    "hipRotX": -93.9,
+    "hipRotY": -180.0,
+    "hipRotZ": 5.1,
+    "hipOffX": 0.011,
+    "hipOffY": -0.035,
+    "hipOffZ": -0.083,
+    "adsScale": 0.00198,
+    "adsRotX": -90.9,
+    "adsRotY": -180.0,
+    "adsRotZ": -0.3,
+    "adsOffX": -0.0165,
+    "adsOffY": -0.023,
+    "adsOffZ": -0.069,
+    "redDotAdsOffsetY": -0.027,
+    "redDotAdsRotX": 1.8,
+    "fov": 48.0,
+    "characterView": {
+      "scale": 0.31,
+      "rotX": 189.0,
+      "rotY": 9.9,
+      "rotZ": 21.0,
+      "offX": -0.51,
+      "offY": 0.73,
+      "offZ": 0.02
+    },
+    "alignmentCorrection": {
+      "scale": 1.54,
+      "rotX": 0.0,
+      "rotY": -20.0,
+      "rotZ": -10.0,
+      "offX": -0.27,
+      "offY": 0.46,
+      "offZ": 0.02
+    }
+  },
+  "marlin": {
+    "characterView": {
+      "scale": 1.0,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "offX": 0.0,
+      "offY": 0.0,
+      "offZ": 0.0
+    },
+    "alignmentCorrection": {
+      "scale": 1.0,
+      "rotX": 0.0,
+      "rotY": 0.0,
+      "rotZ": 0.0,
+      "offX": 0.0,
+      "offY": 0.0,
+      "offZ": 0.0
+    }
+  }
+}
