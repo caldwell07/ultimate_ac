@@ -1,11 +1,972 @@
 {
   "schemaVersion": 1,
   "channel": "STABLE",
-  "snapshotId": "local-1",
+  "snapshotId": "2026-12-06-145527-923",
   "clientVersion": "1.0-SNAPSHOT",
   "minimumLauncherVersion": "1.0.0",
-  "protocolVersion": 10,
-  "publishedAt": "2026-12-03T12:26:28.267868196Z",
+  "protocolVersion": 11,
+  "publishedAt": "2026-12-06T14:55:28.112023459Z",
   "releaseNotes": [],
-  "files": []
+  "files": [
+    {
+      "path": "assets/models/imported/TungstenCube_421ab2fc7301/TungstenCube.mtl",
+      "sizeBytes": 255,
+      "sha256": "392d035b160dce20834bca821d36cdda8f5039abcace6db3d210f83140833fcc"
+    },
+    {
+      "path": "assets/models/imported/TungstenCube_421ab2fc7301/TungstenCube.obj",
+      "sizeBytes": 958,
+      "sha256": "5c4b987c6153c9c5996ffb79f4afc969d8a8cd37c8727779b560e08cb213d33f"
+    },
+    {
+      "path": "assets/models/imported/bench_f5bfae6b342b/miscDetails.png",
+      "sizeBytes": 1751395,
+      "sha256": "27ffd36accaca95f745ffc07bd7df5ab92bd7e2ab4a1b7212fca1842104ca62f"
+    },
+    {
+      "path": "assets/models/imported/block1_5fe576e22ab8/block1.mtl",
+      "sizeBytes": 258,
+      "sha256": "77c616bfd03f8e2912d8c0cd648e0bc449426081086ca179979b1a9c6cdd3a2a"
+    },
+    {
+      "path": "assets/models/imported/block1_5fe576e22ab8/block1.obj",
+      "sizeBytes": 32909,
+      "sha256": "92b7f81c34e670c8d9136099655466595b8a35fb631476ba25ebe4ae4c662902"
+    },
+    {
+      "path": "assets/models/imported/chest_50152c130100/chest.mtl",
+      "sizeBytes": 251,
+      "sha256": "8c03453428962ec6b7752b2a3f1545991e806b5cdf3d7f7323af3b259c7bd367"
+    },
+    {
+      "path": "assets/models/imported/chest_50152c130100/chest.obj",
+      "sizeBytes": 1015,
+      "sha256": "2067fce2c01a74102a48d30788c8032d7ca2a73d2f71ea09104969a92787ab87"
+    },
+    {
+      "path": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.mtl",
+      "sizeBytes": 258,
+      "sha256": "7fa6b97ed87919528da2125145d682d5dc95cb474783138fd4ddab48bec1ed26"
+    },
+    {
+      "path": "assets/models/imported/cornerblock1_0238312ce7f4/cornerblock1.obj",
+      "sizeBytes": 47209,
+      "sha256": "97be730e49c2448d8780578ddff885fd84114299cc9575b4dc703824ecad6f84"
+    },
+    {
+      "path": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.mtl",
+      "sizeBytes": 258,
+      "sha256": "7fa6b97ed87919528da2125145d682d5dc95cb474783138fd4ddab48bec1ed26"
+    },
+    {
+      "path": "assets/models/imported/cornerquarterblock1_b6fde9436bba/cornerquarterblock1.obj",
+      "sizeBytes": 28751,
+      "sha256": "88883a8117c67339b15dbd4ed45f7acc73c2e3789ebff44e612c504593063c33"
+    },
+    {
+      "path": "assets/models/imported/cornerquarterblock2_9af830060c2f/cornerquarterblock2.mtl",
+      "sizeBytes": 258,
+      "sha256": "77c616bfd03f8e2912d8c0cd648e0bc449426081086ca179979b1a9c6cdd3a2a"
+    },
+    {
+      "path": "assets/models/imported/cornerquarterblock2_9af830060c2f/cornerquarterblock2.obj",
+      "sizeBytes": 32000,
+      "sha256": "a208d59f557d6398b0bb2189d9300605a018e2ee2a36d021812c1abc709161c1"
+    },
+    {
+      "path": "assets/models/imported/desk_194b6a318377/desk.mtl",
+      "sizeBytes": 237,
+      "sha256": "c3d93266a1e096981f80b865401151345cda46715217bd979566bf8b3227da07"
+    },
+    {
+      "path": "assets/models/imported/desk_194b6a318377/desk.obj",
+      "sizeBytes": 4307,
+      "sha256": "7795413dc3d80bcc0a4cdb3d76df52371fbc5d452e7677800311fa6e67789282"
+    },
+    {
+      "path": "assets/models/imported/desk_5501d4f1ff50/desk.mtl",
+      "sizeBytes": 246,
+      "sha256": "41fbe4381c9801c1727479263d939628eccfb747f64307864b0e0341a4a5881a"
+    },
+    {
+      "path": "assets/models/imported/desk_5501d4f1ff50/desk.obj",
+      "sizeBytes": 4307,
+      "sha256": "7795413dc3d80bcc0a4cdb3d76df52371fbc5d452e7677800311fa6e67789282"
+    },
+    {
+      "path": "assets/models/imported/oildrum_2c3ea170bc31/oildrum.mtl",
+      "sizeBytes": 279,
+      "sha256": "48d4ee84f748492caf4243ada9a752427ab3d98c6450f98b6d0c690a722d128d"
+    },
+    {
+      "path": "assets/models/imported/oildrum_2c3ea170bc31/oildrum.obj",
+      "sizeBytes": 7593,
+      "sha256": "6aa88e2f7d1c14f750f04c00940929dd797eb546c1774f0747132479bc5dde90"
+    },
+    {
+      "path": "assets/models/imported/oildrum_896e9281c2b5/oildrum.mtl",
+      "sizeBytes": 251,
+      "sha256": "16ec9c449a1fc0cd877925095645fcec7cb5b1ef0440695c47cf5a8cb910bbb4"
+    },
+    {
+      "path": "assets/models/imported/oildrum_896e9281c2b5/oildrum.obj",
+      "sizeBytes": 7593,
+      "sha256": "6aa88e2f7d1c14f750f04c00940929dd797eb546c1774f0747132479bc5dde90"
+    },
+    {
+      "path": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.mtl",
+      "sizeBytes": 258,
+      "sha256": "77c616bfd03f8e2912d8c0cd648e0bc449426081086ca179979b1a9c6cdd3a2a"
+    },
+    {
+      "path": "assets/models/imported/quarterblock1_a68f4fd2a82d/quarterblock1.obj",
+      "sizeBytes": 21226,
+      "sha256": "13718ab91f20d631ede836e8f624691e0ef760d7aac11a5d9d7e67b95664d29f"
+    },
+    {
+      "path": "assets/models/imported/thinblock_403cf9b0baea/thinblock.mtl",
+      "sizeBytes": 258,
+      "sha256": "77c616bfd03f8e2912d8c0cd648e0bc449426081086ca179979b1a9c6cdd3a2a"
+    },
+    {
+      "path": "assets/models/imported/thinblock_403cf9b0baea/thinblock.obj",
+      "sizeBytes": 21975,
+      "sha256": "44f6306769b5353dbdc6a5484ea7691a724ac2d3e7273258ddb3ef1df37a4fcf"
+    },
+    {
+      "path": "assets/textures/9m.png",
+      "sizeBytes": 1597132,
+      "sha256": "f373fc7ab635d83b12e9cb4999bd3d3458fe7f97df6824b0f2e49104027d2778"
+    },
+    {
+      "path": "assets/textures/attachments.png",
+      "sizeBytes": 1970663,
+      "sha256": "12e1798821aae6be2ff72c872f90502498b9dd7989ff2fad1a3434929f67b897"
+    },
+    {
+      "path": "assets/textures/buildingStruct.png",
+      "sizeBytes": 1665506,
+      "sha256": "1e03a84ea8396a4cac8d7fbb9aa6cff6a4e62a292a23d914c06b86b8a57e4c1e"
+    },
+    {
+      "path": "assets/textures/chest.png",
+      "sizeBytes": 2935612,
+      "sha256": "fb0f85490a290161b9a8c5ed7d980e6527f07e414c630c8f08db8fbc4d2d2c86"
+    },
+    {
+      "path": "assets/textures/desk.png",
+      "sizeBytes": 35807,
+      "sha256": "c6a1deeee6684209009eabfcf6f19645bf8e6a8336d5e88e9831f575d3313dab"
+    },
+    {
+      "path": "assets/textures/foliage.png",
+      "sizeBytes": 1152499,
+      "sha256": "81f1170e9bc4a29a91a1162cb15ee1bab5400260ae1342fdd867e13e09dd37d2"
+    },
+    {
+      "path": "assets/textures/oildrum.png",
+      "sizeBytes": 1795222,
+      "sha256": "a47fd227b36e9ddbc1097acc64cf94865e79cb07b7764b1b113679c3af117d2c"
+    },
+    {
+      "path": "assets/textures/scifi_metal_panels_rough.png",
+      "sizeBytes": 4475,
+      "sha256": "ae3a9246136904027a0483dd9aaeaa59ac8cabd3af41122d4d8f08f825314b92"
+    },
+    {
+      "path": "assets/textures/smallSatchel.png",
+      "sizeBytes": 2632329,
+      "sha256": "4ad648fe15688dcfd7bd2cc5edf2f04307fec42aa6f213bb4481196ab6987e6d"
+    },
+    {
+      "path": "maps/gasStation.json",
+      "sizeBytes": 134662,
+      "sha256": "4692e6e6b375e896015a08fa7dde427a4a7a6eab3ab52bed1b32213fca6e9e99"
+    },
+    {
+      "path": "maps/occlusion test.json",
+      "sizeBytes": 60603,
+      "sha256": "360f81594bfc1c5a4e13c8cca834d7fcdc771fc951f29ce4afd1e0c78c142c35"
+    },
+    {
+      "path": "maps/open.json",
+      "sizeBytes": 293,
+      "sha256": "f32b8f2ae0225a3cba21bc8847accf16a0af938eaf6829c885fbe9adef056cf5"
+    },
+    {
+      "path": "maps/safeZone.json",
+      "sizeBytes": 49408,
+      "sha256": "1aa4e50811b3af0fc73caa0d556d30e1228fc1bdf4666794bb3828c1dbca6e99"
+    },
+    {
+      "path": "maps/test.json",
+      "sizeBytes": 197821,
+      "sha256": "67061417292b33f0ec21abef5d65576b6001645db27c19982c7612df38000e72"
+    },
+    {
+      "path": "resources/Bugs",
+      "sizeBytes": 235,
+      "sha256": "e16a9ea36bb7eccf17bf63611e728e626b12e479a231fd96aaf12e203d3b4081"
+    },
+    {
+      "path": "resources/Loot Tiers",
+      "sizeBytes": 1233,
+      "sha256": "6b9bd77691309a6e48cce80587b80aae26768cb8178e2cef98c58f24b5fab84e"
+    },
+    {
+      "path": "resources/Notes",
+      "sizeBytes": 949,
+      "sha256": "b5b7b0658902ed13781398df35f935958195541e1da16f3371faf35b493301e4"
+    },
+    {
+      "path": "resources/Smoke Test",
+      "sizeBytes": 1318,
+      "sha256": "c95d77a2b17a4157498802693b15dc6bf9499bc5e090d2489bc946ff4a642d9a"
+    },
+    {
+      "path": "resources/center_view_pose.json",
+      "sizeBytes": 498,
+      "sha256": "b3483fe025cb1b090674ba19dd40e13cc0f2d4b0151025fb733e13513cce1b87"
+    },
+    {
+      "path": "resources/characterModel/Char.fbx",
+      "sizeBytes": 1852588,
+      "sha256": "29b900305024a9dd89b0d71b47b30f1fe0d19d373d4def4667fa99dbb31ca4cc"
+    },
+    {
+      "path": "resources/characterModel/Low-Poly PS2 NPC Texture Atlas.png",
+      "sizeBytes": 1358425,
+      "sha256": "08b4d66ec63af199c18d3620c885790c0230290616d064b2fdd2a5ef02575866"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Default_Mag.mtl",
+      "sizeBytes": 975,
+      "sha256": "1a8f51dcc1bfa0b42e270504a5bcb9b80ffb3884a42543d42e4b862541ab58ee"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Default_Mag.obj",
+      "sizeBytes": 1097,
+      "sha256": "7dcf5b73ffb61e16c567b25c17b023b0f44a558d23983c81dff1c25a669010d0"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Default_Muzzle.mtl",
+      "sizeBytes": 975,
+      "sha256": "1a8f51dcc1bfa0b42e270504a5bcb9b80ffb3884a42543d42e4b862541ab58ee"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Default_Muzzle.obj",
+      "sizeBytes": 20511,
+      "sha256": "1bd0c8c3349ccf22c5269d85d905930a27ac354d8d089f5acaf19812fb295bb5"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Extended_Mag.mtl",
+      "sizeBytes": 264,
+      "sha256": "baaa21069f980e927d720f1bf13c13382ca7fa1a6a1f365cf45da3299b5b878b"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Extended_Mag.obj",
+      "sizeBytes": 7496,
+      "sha256": "ae2859b1bd285463bcd70582bbe4dde39312e9164d9de9064c7c564c259e0923"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Fire.fbx",
+      "sizeBytes": 468620,
+      "sha256": "dc7bc1d29729f11addc785c1023fc77ad32d16921894dd9bc5eaaa307ba8d7ad"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_First_Equip.fbx",
+      "sizeBytes": 483196,
+      "sha256": "f224f2477ccd1d170368cde3ef5ae797f53bafbfabe690831e52837ea6b52e15"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Idle.fbx",
+      "sizeBytes": 468460,
+      "sha256": "f889430ae67b8c0d3c94082d999faf330c8b15c71d7fa3b014ca9f616274b512"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Iron_Sights.mtl",
+      "sizeBytes": 975,
+      "sha256": "1a8f51dcc1bfa0b42e270504a5bcb9b80ffb3884a42543d42e4b862541ab58ee"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Iron_Sights.obj",
+      "sizeBytes": 6633,
+      "sha256": "7d075545d06e53027b5fd85acc0bb2cb9966164de755a2a7bc1532e5d267d9fe"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Red_Dot.mtl",
+      "sizeBytes": 291,
+      "sha256": "2a99647bfe4cbeea268d37cf92847e855f029dcbc9400efbd5966b486e3862bf"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Red_Dot.obj",
+      "sizeBytes": 16099,
+      "sha256": "cca6d495624bca25ca685450a24b1ad2327a58add6aa6b9126957d7f4bd09417"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Reload.fbx",
+      "sizeBytes": 500412,
+      "sha256": "025b5d909a6988772dea8888400f88696fa1d6f0fec4ee7275782b8dad3cf34d"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Sprint.fbx",
+      "sizeBytes": 469564,
+      "sha256": "bb8d1109b3dc479fb0423ffe3d643695754abc67521aa922adb4bdac21a36369"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Suppressor.mtl",
+      "sizeBytes": 260,
+      "sha256": "579e08f4d11955725f604a4b5fd1b98c961d7db7a6f39d87e6ac4f438a18dcac"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/FPS_Thompson_Suppressor.obj",
+      "sizeBytes": 5278,
+      "sha256": "7d05241c30be944fd3626bce727f362f852c72a9d019d77d5332752133e1a04e"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/armsBlack.jpeg",
+      "sizeBytes": 662901,
+      "sha256": "36bf1d8fdfec2a5a05ffb52e94b01e6bb704cd9ecd2c0d95fd7ba485f162bf4c"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/attachments.png",
+      "sizeBytes": 1970663,
+      "sha256": "12e1798821aae6be2ff72c872f90502498b9dd7989ff2fad1a3434929f67b897"
+    },
+    {
+      "path": "resources/firstPersonAnimation/thompson/thompson.jpeg",
+      "sizeBytes": 464698,
+      "sha256": "438cc251a61f97d3f8faeddd958e481a7740dfa04754c5f267e5528fcb242b38"
+    },
+    {
+      "path": "resources/objects/ammunition/9m.mtl",
+      "sizeBytes": 254,
+      "sha256": "abf7a85931705fa698322db63d724ae906553f47ad39dd59d591e530aa64b09f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m.obj",
+      "sizeBytes": 4409,
+      "sha256": "bf8e177f5d432b60888261c5ef26485dcb513e275e8de0a2a5bd560c24d86cbe"
+    },
+    {
+      "path": "resources/objects/ammunition/9m.png",
+      "sizeBytes": 1597132,
+      "sha256": "f373fc7ab635d83b12e9cb4999bd3d3458fe7f97df6824b0f2e49104027d2778"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_100.mtl",
+      "sizeBytes": 436,
+      "sha256": "e82adfa8c3c832b97bb00a2b62b721fc2c2cf8ebed0d00a66a4fd739cc4b6012"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_100.obj",
+      "sizeBytes": 33973,
+      "sha256": "cb0a551af070e5ec38e024279a2af917417e05bbc817ffb482c81ffa33fbb0e3"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_1000.mtl",
+      "sizeBytes": 622,
+      "sha256": "153d9e5598bd2dabe7fe8291e4b0515457dd1352f886dd3b4b208f96c89859f8"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_1000.obj",
+      "sizeBytes": 23177,
+      "sha256": "e21de2ce42f49c88db918b021de1c9c8077d967752fca9c2716b602f6fc94278"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_10000.mtl",
+      "sizeBytes": 994,
+      "sha256": "07d95f2a6e156ec84f1e261d1dceae2e10051a873e6254b40e9b2959648d241c"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_10000.obj",
+      "sizeBytes": 84418,
+      "sha256": "f96b03bff7ddf92cd722b8d61e8becfd438230ebcbaa6a239b2b9f8ce6ff0e7f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_2.mtl",
+      "sizeBytes": 254,
+      "sha256": "abf7a85931705fa698322db63d724ae906553f47ad39dd59d591e530aa64b09f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_2.obj",
+      "sizeBytes": 6639,
+      "sha256": "ed45bd718fd68138e5187808c4b3c40d01329f000b3978a034c759849171f81d"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_25.mtl",
+      "sizeBytes": 436,
+      "sha256": "e82adfa8c3c832b97bb00a2b62b721fc2c2cf8ebed0d00a66a4fd739cc4b6012"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_25.obj",
+      "sizeBytes": 18497,
+      "sha256": "343d99ed3b021a5a858945ac82950425de7eaff54b7af7875093b3aa2ecc7522"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_250.mtl",
+      "sizeBytes": 436,
+      "sha256": "e82adfa8c3c832b97bb00a2b62b721fc2c2cf8ebed0d00a66a4fd739cc4b6012"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_250.obj",
+      "sizeBytes": 98146,
+      "sha256": "6c7422ea7d2f5b7a1771c33c3b547e7875f90ee15675262a453a1e515ba51eed"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_3.mtl",
+      "sizeBytes": 254,
+      "sha256": "abf7a85931705fa698322db63d724ae906553f47ad39dd59d591e530aa64b09f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_3.obj",
+      "sizeBytes": 8885,
+      "sha256": "9ab7d8fd8d4d6a80fbdab8dec7e3e7bd808f0c19f9a1b6fc3fbad4f19bcbba8e"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_4.mtl",
+      "sizeBytes": 254,
+      "sha256": "abf7a85931705fa698322db63d724ae906553f47ad39dd59d591e530aa64b09f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_4.obj",
+      "sizeBytes": 11248,
+      "sha256": "60d93039e0382395af249e6636affb614ca84130748622210d2611a226f1813e"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_5.mtl",
+      "sizeBytes": 254,
+      "sha256": "abf7a85931705fa698322db63d724ae906553f47ad39dd59d591e530aa64b09f"
+    },
+    {
+      "path": "resources/objects/ammunition/9m_5.obj",
+      "sizeBytes": 14504,
+      "sha256": "4e4af728a196505e783d9286f8c9f3c420212c46ec380e7a82706ab4c55d4d35"
+    },
+    {
+      "path": "resources/objects/attachments/attachments.png",
+      "sizeBytes": 1970663,
+      "sha256": "12e1798821aae6be2ff72c872f90502498b9dd7989ff2fad1a3434929f67b897"
+    },
+    {
+      "path": "resources/objects/attachments/extendedMag.mtl",
+      "sizeBytes": 264,
+      "sha256": "baaa21069f980e927d720f1bf13c13382ca7fa1a6a1f365cf45da3299b5b878b"
+    },
+    {
+      "path": "resources/objects/attachments/extendedMag.obj",
+      "sizeBytes": 7496,
+      "sha256": "ae2859b1bd285463bcd70582bbe4dde39312e9164d9de9064c7c564c259e0923"
+    },
+    {
+      "path": "resources/objects/attachments/redDot.mtl",
+      "sizeBytes": 257,
+      "sha256": "76d03ae67e179b89532a131216d02c08864db84aac8aeb1072067917e5e14207"
+    },
+    {
+      "path": "resources/objects/attachments/redDot.obj",
+      "sizeBytes": 5587,
+      "sha256": "c5c3f0a1aa8a975069e0137271e05b4bf4acbbbe2be97f6344575022996c91de"
+    },
+    {
+      "path": "resources/objects/attachments/suppressor.mtl",
+      "sizeBytes": 257,
+      "sha256": "a9bb50418c5c4a8be352a3e9fb246c1083a4bf4dc58bd63caf6014c13baa13eb"
+    },
+    {
+      "path": "resources/objects/attachments/suppressor.obj",
+      "sizeBytes": 4718,
+      "sha256": "2ff5f361a26743dfbde08d649ff7b584679591129e45e691b08676e6b9ece70f"
+    },
+    {
+      "path": "resources/objects/backpacks/smallSatchel.mtl",
+      "sizeBytes": 258,
+      "sha256": "b269044c84e7c7c09924856024183e78ad3bdd63be563af34850c61f719225ba"
+    },
+    {
+      "path": "resources/objects/backpacks/smallSatchel.obj",
+      "sizeBytes": 27789,
+      "sha256": "6fdef6ad5a2a1e4ba9a1f12a805b58a729276972d63d5c42060e22bcb1112c45"
+    },
+    {
+      "path": "resources/objects/backpacks/smallSatchel.png",
+      "sizeBytes": 2632329,
+      "sha256": "4ad648fe15688dcfd7bd2cc5edf2f04307fec42aa6f213bb4481196ab6987e6d"
+    },
+    {
+      "path": "resources/objects/foliage/dead_foliage.mtl",
+      "sizeBytes": 276,
+      "sha256": "85d0abbba2e4418b03dc9444c5233292505feb65ac0283301247b75685161bde"
+    },
+    {
+      "path": "resources/objects/foliage/dead_foliage.obj",
+      "sizeBytes": 605,
+      "sha256": "760f197b7d6bea3aa8909aeaaca3d5299246111fe798bae95bdca54341b5bedd"
+    },
+    {
+      "path": "resources/objects/foliage/foliage.mtl",
+      "sizeBytes": 276,
+      "sha256": "85d0abbba2e4418b03dc9444c5233292505feb65ac0283301247b75685161bde"
+    },
+    {
+      "path": "resources/objects/foliage/foliage.obj",
+      "sizeBytes": 600,
+      "sha256": "5b0ba2fc2563a35881f3cd1c852f2bbc64d541d9dfd17e1ece68fa0c3ef9cfca"
+    },
+    {
+      "path": "resources/objects/foliage/foliage.png",
+      "sizeBytes": 1152499,
+      "sha256": "81f1170e9bc4a29a91a1162cb15ee1bab5400260ae1342fdd867e13e09dd37d2"
+    },
+    {
+      "path": "resources/objects/storage/chest.mtl",
+      "sizeBytes": 235,
+      "sha256": "b2f940b93e188bf90d7515ffd3b67d6167ee26650aaa59ea6bd518aebe489422"
+    },
+    {
+      "path": "resources/objects/storage/chest.obj",
+      "sizeBytes": 1015,
+      "sha256": "2067fce2c01a74102a48d30788c8032d7ca2a73d2f71ea09104969a92787ab87"
+    },
+    {
+      "path": "resources/objects/weapons/marlin/marlin.mtl",
+      "sizeBytes": 270,
+      "sha256": "f1ee6f4bad4c4e80f17dfc671f3c05c81e07eea1ebfada2afda6b8a0ed943188"
+    },
+    {
+      "path": "resources/objects/weapons/marlin/marlin.obj",
+      "sizeBytes": 9296,
+      "sha256": "1da46bfcc3d3db5e507b98e0ced50067a4b275796d9ff23979976b0d7f219f00"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/attachments.png",
+      "sizeBytes": 1970663,
+      "sha256": "12e1798821aae6be2ff72c872f90502498b9dd7989ff2fad1a3434929f67b897"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompson.jpeg",
+      "sizeBytes": 464698,
+      "sha256": "438cc251a61f97d3f8faeddd958e481a7740dfa04754c5f267e5528fcb242b38"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompson.mtl",
+      "sizeBytes": 239,
+      "sha256": "a1a424479af4abbb6ce4a7e81518688fd6e441f4728a0981b9b50ac8258e4c61"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompson.obj",
+      "sizeBytes": 11772,
+      "sha256": "7ce76d4e8cbdbfea635a3c930bde2d87c293ab44e3088f50689a00e8f5031b85"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonMagDefault.mtl",
+      "sizeBytes": 239,
+      "sha256": "a1a424479af4abbb6ce4a7e81518688fd6e441f4728a0981b9b50ac8258e4c61"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonMagDefault.obj",
+      "sizeBytes": 1036,
+      "sha256": "9b4d4e1bff8252f5807f7390a41e08d51bcac1d0fdf979b02ed76b69bd9a096e"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonMuzzleDefault.mtl",
+      "sizeBytes": 239,
+      "sha256": "a1a424479af4abbb6ce4a7e81518688fd6e441f4728a0981b9b50ac8258e4c61"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonMuzzleDefault.obj",
+      "sizeBytes": 3417,
+      "sha256": "bb6c0f82ec16f71a5b3fe20ebd3e1e95412162f55ef99b2364187ff22996f5d3"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonRedDot.mtl",
+      "sizeBytes": 257,
+      "sha256": "76d03ae67e179b89532a131216d02c08864db84aac8aeb1072067917e5e14207"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonRedDot.obj",
+      "sizeBytes": 5667,
+      "sha256": "377170ccbad63d8022b7692ee007c6172a507b5f6233487abc5c938bd287626c"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonSightDefault.mtl",
+      "sizeBytes": 239,
+      "sha256": "a1a424479af4abbb6ce4a7e81518688fd6e441f4728a0981b9b50ac8258e4c61"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonSightDefault.obj",
+      "sizeBytes": 1039,
+      "sha256": "628aceadef26ab33448711b82dc3be9bdf4dab0dd3a38cada30c094c09655cad"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonSupressor.mtl",
+      "sizeBytes": 257,
+      "sha256": "51c36d2df8981fc301ef74b43232d9a4515798797f3f4da6d4949df1fc5518dc"
+    },
+    {
+      "path": "resources/objects/weapons/thompson/thompsonSupressor.obj",
+      "sizeBytes": 2262,
+      "sha256": "92f4b942f1db9834ee25ed23a721e21aeb6fab5873640f65090be9eac16ac601"
+    },
+    {
+      "path": "resources/sounds/attachments/attachGeneral.wav",
+      "sizeBytes": 45376,
+      "sha256": "004ecc9d22b94e13b0e88dc6054a2f6b1b0afad336fb356c33bfb9c5daf13305"
+    },
+    {
+      "path": "resources/sounds/attachments/attachMuzzle.wav",
+      "sizeBytes": 40720,
+      "sha256": "4cc4b0777ca9225b778965c3592dab9b74d930bf1c2e31ef044a803a1ff25a67"
+    },
+    {
+      "path": "resources/sounds/attachments/attachSight.wav",
+      "sizeBytes": 83660,
+      "sha256": "4418c3a5b5343f72a08aa1c6a77a13364ca6893e00876a51aa37939ea4853f60"
+    },
+    {
+      "path": "resources/sounds/concreteFootstep1.wav",
+      "sizeBytes": 28150,
+      "sha256": "1cbed11a4a675b97c21b8b7c8dc5e7051376e1db7ed30386b31cd84694fa81d1"
+    },
+    {
+      "path": "resources/sounds/concreteFootstep2.wav",
+      "sizeBytes": 28150,
+      "sha256": "c48d312801405e16ed7fec51770c55b5a8e9ce71f62a5518cac20bc046933c19"
+    },
+    {
+      "path": "resources/sounds/concreteFootstep3.wav",
+      "sizeBytes": 28150,
+      "sha256": "1e5956292a0bc93ca7182bb6c2023626a70fff8d49791720011e3eef284b2649"
+    },
+    {
+      "path": "resources/sounds/footstep1.wav",
+      "sizeBytes": 27442,
+      "sha256": "1c717520958cbdd987c74c2e38918af55e42fd8d44620c0e6021317b1a50f86c"
+    },
+    {
+      "path": "resources/sounds/footstep2.wav",
+      "sizeBytes": 27442,
+      "sha256": "a792c14cb466fc775c8164bc99d076fefa117137b773befc0655dc68af94019b"
+    },
+    {
+      "path": "resources/sounds/footstep3.wav",
+      "sizeBytes": 27442,
+      "sha256": "aa90d0693d1c279280ca17f1c36a8fd68eddd0cc4bbb1bab828c04cc83f70fcb"
+    },
+    {
+      "path": "resources/sounds/hitmarkers/hitmarker.wav",
+      "sizeBytes": 2758,
+      "sha256": "66c24052437f662cd9fcf14bd86494792588a0786e01ac7face9409f3eb3b824"
+    },
+    {
+      "path": "resources/sounds/metalFootstep1.wav",
+      "sizeBytes": 35228,
+      "sha256": "1c3bc9ba290fed5d76bb69f6c1e0ae899561aa61344309d7f5a71108756f9657"
+    },
+    {
+      "path": "resources/sounds/metalFootstep2.wav",
+      "sizeBytes": 35228,
+      "sha256": "b9a1a97ba714472bb229167f22293f4288ac59e3f71b2b9dd948947058c57c59"
+    },
+    {
+      "path": "resources/sounds/metalFootstep3.wav",
+      "sizeBytes": 35228,
+      "sha256": "69b04bf5027d396d0280446b106d457b3ab9debbf6376394c40308e466544ed6"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonBolt.wav",
+      "sizeBytes": 136396,
+      "sha256": "83b03ac1258e444035f2486870a2ed106acde1d4819441c5c4f3e1ed16ba49d4"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonMagIn.wav",
+      "sizeBytes": 33112,
+      "sha256": "87f20374219ea2e2086e3d7843bbf88fc20ddb0fb86ed614a35f7cfeea4ee139"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonMagOut.wav",
+      "sizeBytes": 158448,
+      "sha256": "62e97721677c7fadf0eec36c11f3324522673044a240a1987c5c4c3aca7d2cd0"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonShot.wav",
+      "sizeBytes": 21356,
+      "sha256": "90aaf1392e34edb2682e1216d9091434c315f032c68c1aa4d8d005d9193c8852"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonShotLoop.wav",
+      "sizeBytes": 87436,
+      "sha256": "bbbca90f09ad961aa8784c99acebfae02d84ff1da5bb72019cc18d68e97e99e1"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonSuppressedShot.wav",
+      "sizeBytes": 15868,
+      "sha256": "37b2bd402cd9e22ccffcd8489fd39d515615b8a366cc8670dac7d5b0b59fd8b8"
+    },
+    {
+      "path": "resources/sounds/weapons/thompson/thompsonSuppressedShotLoop.wav",
+      "sizeBytes": 87436,
+      "sha256": "09b3b0ed3132c07b730672a89eef6f5ac0d8b63d2c99966126da2037b7b8c209"
+    },
+    {
+      "path": "resources/sounds/woodFootstep1.wav",
+      "sizeBytes": 30808,
+      "sha256": "787c85a457c664f0cc8c7794bbef12170923ee0e6cfaea187cf4db7d3a0718a7"
+    },
+    {
+      "path": "resources/sounds/woodFootstep2.wav",
+      "sizeBytes": 30808,
+      "sha256": "87b18f6ee3878eb08a3d718feeb4069a735e180d7b7fb62010c526c072ff3032"
+    },
+    {
+      "path": "resources/sounds/woodFootstep3.wav",
+      "sizeBytes": 30808,
+      "sha256": "87b18f6ee3878eb08a3d718feeb4069a735e180d7b7fb62010c526c072ff3032"
+    },
+    {
+      "path": "resources/sounds/zombies/punch_1.wav",
+      "sizeBytes": 154396,
+      "sha256": "6f5dd5399956b93a4fd95a9b715cb9b5cc2986b7124271a0e24553ba87d9c693"
+    },
+    {
+      "path": "resources/textures/asphalt.png",
+      "sizeBytes": 7751,
+      "sha256": "017d77f2d8a356d0293e8ed5f6d399bc14d9dc98eecf4d4b3f0cfd62ee4e12d1"
+    },
+    {
+      "path": "resources/textures/brush.png",
+      "sizeBytes": 4471,
+      "sha256": "8257d2719ce026ab2ecf264ce35979d1085f8705bbe16afdb0b6d234804b6a71"
+    },
+    {
+      "path": "resources/textures/bullet_hole.png",
+      "sizeBytes": 342324,
+      "sha256": "145e96f65757511adc696f8ac1598fcf9dfdc3d4ca57257ba43d0eaeec931616"
+    },
+    {
+      "path": "resources/textures/concrete.png",
+      "sizeBytes": 2313,
+      "sha256": "42df8061555369486a679363b144c1f3bee8f2e149a08812fc57ea5336dc38ff"
+    },
+    {
+      "path": "resources/textures/dry_mud.png",
+      "sizeBytes": 7527,
+      "sha256": "c0c632b8c1fe136f06c453a9b7228e5e857edbba15f22db7b19ec451d6084cc2"
+    },
+    {
+      "path": "resources/textures/firstPerson/arms.jpeg",
+      "sizeBytes": 662901,
+      "sha256": "36bf1d8fdfec2a5a05ffb52e94b01e6bb704cd9ecd2c0d95fd7ba485f162bf4c"
+    },
+    {
+      "path": "resources/textures/firstPerson/thompson.jpeg",
+      "sizeBytes": 464698,
+      "sha256": "438cc251a61f97d3f8faeddd958e481a7740dfa04754c5f267e5528fcb242b38"
+    },
+    {
+      "path": "resources/textures/grass.png",
+      "sizeBytes": 5941,
+      "sha256": "c2ddd6b7ed509b4dd37f32dca53a7fcf3b20179ec0307be751ef01a0722a7b16"
+    },
+    {
+      "path": "resources/textures/gravel.png",
+      "sizeBytes": 5204,
+      "sha256": "a0ab90cac4e6061f5aa718c900c6ef7f05e6e2bc7495b8535a484ff822332dc8"
+    },
+    {
+      "path": "resources/textures/ground.png",
+      "sizeBytes": 4696,
+      "sha256": "97003032c0d2dcd2fc446953bd6d6c575a481d619a8d73d62ee85cdc8470449d"
+    },
+    {
+      "path": "resources/textures/hitmarkers/hitmarker.png",
+      "sizeBytes": 662,
+      "sha256": "4266637f4ba13cdcaa1d70159051ca18eac9963b66a5cd67be84ee781d1cf8b8"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge.png",
+      "sizeBytes": 244,
+      "sha256": "2762f8df0edb53e6325940606c6ff7c4c92986ac4d1a7909a4d519bba5149917"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_1.png",
+      "sizeBytes": 281,
+      "sha256": "4e7d2c488906f7295cd1dae61c422bfe2386a6870687470c5c160ea20c6e3710"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_100.png",
+      "sizeBytes": 1194,
+      "sha256": "ea89f1c12914806cfe48ae403884c7e9c76854a602552b3e68bf2b90f5087e99"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_1000.png",
+      "sizeBytes": 1031,
+      "sha256": "3f4ae947558f475d6116036b088b5c5b2bb8b1f01f4ab431b3aca31db5c97cbe"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_10000.png",
+      "sizeBytes": 905,
+      "sha256": "a18b0eb79ddb439c89f89f0b137a1be35a3ebf63611f11e252a0811ecef30962"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_2.png",
+      "sizeBytes": 357,
+      "sha256": "37912e8663d644ff05f0f3c3c8c6098ee32384cd58ac7afc4eb796dffc9b2034"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_25.png",
+      "sizeBytes": 1036,
+      "sha256": "728fe052952ee69e498d259b5b8868c9d47322132750b6874340701317934dc8"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_250.png",
+      "sizeBytes": 1147,
+      "sha256": "4c189ac82e47bfc6bed3968c78becf865277e5b717efc785f0649f5067d811fd"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_3.png",
+      "sizeBytes": 400,
+      "sha256": "ed7c18d829afd7becdd44d89076cf7d0563ed59d3e6322be2fb47a13c6bc69d3"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_4.png",
+      "sizeBytes": 584,
+      "sha256": "c3f3443fcae91773edebd2fa24280493aee224b877beb4e5348693402e3d11cc"
+    },
+    {
+      "path": "resources/textures/icons/9m_cartridge_5.png",
+      "sizeBytes": 660,
+      "sha256": "b02741b566f4c6e8560778af3e724ce1cf9949b8b02e1c95843525d8a4d46d7c"
+    },
+    {
+      "path": "resources/textures/icons/extendedMag.png",
+      "sizeBytes": 148,
+      "sha256": "a9bbe442fdd49b2d3a1023298b2caeffbb6a5c995077490f81d6153358264461"
+    },
+    {
+      "path": "resources/textures/icons/redDot.png",
+      "sizeBytes": 695,
+      "sha256": "3a5f6b0a65f1677d2c8ecbe9522ad5610f3af9522d5f960f693059ec2c468303"
+    },
+    {
+      "path": "resources/textures/icons/smallSatchel.png",
+      "sizeBytes": 1054,
+      "sha256": "6251a5dd7ab4b04e5d1c226d535aeabc0c3a9096a1708b66b33740e65e3a65d4"
+    },
+    {
+      "path": "resources/textures/icons/suppressor.png",
+      "sizeBytes": 798,
+      "sha256": "824fa7f4ee53dc7b8536d176709e4a91d8c5f6dc3bf3c90440b8bb4d5056b901"
+    },
+    {
+      "path": "resources/textures/icons/thompson.png",
+      "sizeBytes": 284,
+      "sha256": "b33c3bdfbf1fc2345df9a777b02169015f5060aa0d707720767b9083feab738b"
+    },
+    {
+      "path": "resources/textures/iconsConfig/icon_poses.json",
+      "sizeBytes": 588,
+      "sha256": "25f23f9b20b9fd8d34651ba3299187dae43dc5fa6c54d0c225b13f9bf07a4cbf"
+    },
+    {
+      "path": "resources/textures/invBackpack.png",
+      "sizeBytes": 936,
+      "sha256": "470746d30f33121586a7973a76b9860b70f4a7fbb320ee3743bfaadea4d54a30"
+    },
+    {
+      "path": "resources/textures/invBelt.png",
+      "sizeBytes": 672,
+      "sha256": "798f6ebdb242da392dd3dbd168d79e3fd79f70c3c422ff477df9ef5d563e8992"
+    },
+    {
+      "path": "resources/textures/invBoots.png",
+      "sizeBytes": 645,
+      "sha256": "0d8d195e5f56cd973e224095d66fce8fe00079805c41d1a373c4745577606644"
+    },
+    {
+      "path": "resources/textures/invHands.png",
+      "sizeBytes": 891,
+      "sha256": "4948ee99c8343688a1c5efce07baac6b3ac00e60a14aeafb167ec70afc259cae"
+    },
+    {
+      "path": "resources/textures/invHelmet.png",
+      "sizeBytes": 681,
+      "sha256": "52c7bff1e1ed976717c2836bea55c8d1c82803c4fd2e0ab5b7f521aa02766f80"
+    },
+    {
+      "path": "resources/textures/invPants.png",
+      "sizeBytes": 546,
+      "sha256": "3fe199a1a2baccdca6206297f2db45b9474250e010717567a90d58756b26ac44"
+    },
+    {
+      "path": "resources/textures/invPrimary.png",
+      "sizeBytes": 633,
+      "sha256": "04e4a84a5d1a79393b5bed2d1f1cbb338116b0c7e7aa79dc7e9d6a48cb417703"
+    },
+    {
+      "path": "resources/textures/invSecondary.png",
+      "sizeBytes": 594,
+      "sha256": "65675525aba53c072fc477a0f9729bebff8efde3ce1aeb43f185e2ba9b48ae8c"
+    },
+    {
+      "path": "resources/textures/invShirt.png",
+      "sizeBytes": 663,
+      "sha256": "08223e6aa9b269bb12f86b8440819c7908a1fa52c2179c404e9817c581183403"
+    },
+    {
+      "path": "resources/textures/invVest.png",
+      "sizeBytes": 672,
+      "sha256": "8697a8a50e388636d715a12a1c24f775812a14ea891dd3a0e8b63b7536bf64a4"
+    },
+    {
+      "path": "resources/textures/metal.png",
+      "sizeBytes": 3187,
+      "sha256": "3309d0e996e1a3f44f1193c541c6be16b9ab9989155e844a54cd6de02fc74c23"
+    },
+    {
+      "path": "resources/textures/oildrum.png",
+      "sizeBytes": 1795222,
+      "sha256": "a47fd227b36e9ddbc1097acc64cf94865e79cb07b7764b1b113679c3af117d2c"
+    },
+    {
+      "path": "resources/textures/rock.png",
+      "sizeBytes": 4696,
+      "sha256": "97003032c0d2dcd2fc446953bd6d6c575a481d619a8d73d62ee85cdc8470449d"
+    },
+    {
+      "path": "resources/textures/wood.png",
+      "sizeBytes": 2132,
+      "sha256": "fa6bc22d841e0d934d1907c53bf7ace5af32e3d02a569c6a0b47e2600c284c56"
+    },
+    {
+      "path": "resources/weapon_pose.json",
+      "sizeBytes": 1115,
+      "sha256": "f16d2243a2d48e798cf799bb34fdcd5a3cbd9b55b8f2e5f55357d5a723bebfc2"
+    },
+    {
+      "path": "resources/zombies/Zombie_Attack_1.fbx",
+      "sizeBytes": 238524,
+      "sha256": "0a326a0502019d99f35868b62bc5d5b2cdea3bde56a39fc7a538384cb62ad096"
+    },
+    {
+      "path": "resources/zombies/Zombie_Death_1.fbx",
+      "sizeBytes": 231212,
+      "sha256": "95077879dbbef7f496d57366a6a55920bb91c72e5726a79d294af3c8b52f0cf1"
+    },
+    {
+      "path": "resources/zombies/Zombie_Idle_1.fbx",
+      "sizeBytes": 239004,
+      "sha256": "bcec07664f6817c5e1c9d8241a8521f1f1997a27d485bddd3837e133bfef47b5"
+    },
+    {
+      "path": "resources/zombies/Zombie_Walk_1.fbx",
+      "sizeBytes": 229132,
+      "sha256": "d6c5a02e9fbaa64703d629c435c7f210e2bb5ba5db35d35c7cba35abb02fb969"
+    },
+    {
+      "path": "resources/zombies/zombie.jpeg",
+      "sizeBytes": 73023,
+      "sha256": "8af856e29fca12cba28832fbe6fee9ef7f7f5db8cb806e6c7373cf0782ae426a"
+    }
+  ]
 }
